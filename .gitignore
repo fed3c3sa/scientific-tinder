@@ -1,0 +1,8 @@
+node_modules
+.next
+out
+.data_extracted
+*.log
+.DS_Store
+HackatonData_version0.zip
+WhatsApp*

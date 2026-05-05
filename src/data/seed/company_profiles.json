@@ -1,0 +1,122 @@
+[
+  {
+    "user_id": "a689e628-e61d-47bc-9a55-55db54876c2e",
+    "industry": "MedTech",
+    "company_stage": "startup",
+    "innovation_budget_range": "medium",
+    "time_horizon": "short",
+    "looking_for": "technology"
+  },
+  {
+    "user_id": "eea9603f-6538-41c4-be81-c86ef3578ce0",
+    "industry": "AgriTech",
+    "company_stage": "scaleup",
+    "innovation_budget_range": "high",
+    "time_horizon": "mid",
+    "looking_for": "research_partner"
+  },
+  {
+    "user_id": "0ab767a9-7b42-48c8-b949-7a8a9c7b4f72",
+    "industry": "Cybersecurity",
+    "company_stage": "startup",
+    "innovation_budget_range": "medium",
+    "time_horizon": "short",
+    "looking_for": "technology"
+  },
+  {
+    "user_id": "20d13d00-37f9-4205-a888-76b9a8bedb4c",
+    "industry": "Energy",
+    "company_stage": "scaleup",
+    "innovation_budget_range": "high",
+    "time_horizon": "long",
+    "looking_for": "research_partner"
+  },
+  {
+    "user_id": "5b71d41d-47cb-49f9-b0c6-ce6d12f06d8c",
+    "industry": "BioTech",
+    "company_stage": "startup",
+    "innovation_budget_range": "high",
+    "time_horizon": "mid",
+    "looking_for": "acquisition"
+  },
+  {
+    "user_id": "f4f992d5-93b7-483e-a448-1ad3bc3038b3",
+    "industry": "Logistics",
+    "company_stage": "scaleup",
+    "innovation_budget_range": "medium",
+    "time_horizon": "short",
+    "looking_for": "technology"
+  },
+  {
+    "user_id": "30d88699-0d3a-45d1-b998-01e5207424c4",
+    "industry": "FinTech",
+    "company_stage": "corporate",
+    "innovation_budget_range": "high",
+    "time_horizon": "long",
+    "looking_for": "research_partner"
+  },
+  {
+    "user_id": "a071262d-8fec-4277-9cb1-123421700ba8",
+    "industry": "AgriTech",
+    "company_stage": "startup",
+    "innovation_budget_range": "low",
+    "time_horizon": "mid",
+    "looking_for": "technology"
+  },
+  {
+    "user_id": "b6573290-574d-4065-87c9-17ff1a8e97b8",
+    "industry": "HealthTech",
+    "company_stage": "scaleup",
+    "innovation_budget_range": "medium",
+    "time_horizon": "mid",
+    "looking_for": "acquisition"
+  },
+  {
+    "user_id": "dc5d2d24-803a-4320-afee-57830c6e6905",
+    "industry": "SpaceTech",
+    "company_stage": "startup",
+    "innovation_budget_range": "high",
+    "time_horizon": "long",
+    "looking_for": "research_partner"
+  },
+  {
+    "user_id": "b07bdcf3-669f-44a3-aa35-be49e37c7709",
+    "industry": "MedTech",
+    "company_stage": "startup",
+    "innovation_budget_range": "medium",
+    "time_horizon": "mid",
+    "looking_for": "technology"
+  },
+  {
+    "user_id": "a69f9b30-a889-4425-8696-ad652e1dc283",
+    "industry": "EdTech",
+    "company_stage": "scaleup",
+    "innovation_budget_range": "low",
+    "time_horizon": "short",
+    "looking_for": "technology"
+  },
+  {
+    "user_id": "05c16008-3070-4a0a-a78a-e676226b87f8",
+    "industry": "CleanTech",
+    "company_stage": "corporate",
+    "innovation_budget_range": "high",
+    "time_horizon": "long",
+    "looking_for": "research_partner"
+  },
+  {
+    "user_id": "b2f17250-c873-475b-bf3b-b022e3557ce7",
+    "industry": "Logistics",
+    "company_stage": "startup",
+    "innovation_budget_range": "medium",
+    "time_horizon": "short",
+    "looking_for": "technology"
+  },
+  {
+    "user_id": "1c2b25d8-8658-4ab9-bd71-dff75512f0c4",
+    "industry": "HealthTech",
+    "company_stage": "corporate",
+    "innovation_budget_range": "high",
+    "time_horizon": "long",
+    "looking_for": "acquisition"
+  }
+]

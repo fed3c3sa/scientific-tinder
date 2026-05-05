@@ -1,0 +1,182 @@
+[
+  {
+    "user_id": "628dead4-574a-47af-b0a8-9241cb61b22d",
+    "institution": "University of Accra",
+    "field": "Computational Biology",
+    "trl_level": 3,
+    "publication_count": 12,
+    "patent_count": 1,
+    "looking_for": "funding"
+  },
+  {
+    "user_id": "ad0848d8-f5cf-4a5e-bfdf-b7ecdab4a6d6",
+    "institution": "TU Munich",
+    "field": "Quantum Sensing",
+    "trl_level": 6,
+    "publication_count": 47,
+    "patent_count": 5,
+    "looking_for": "industry_partner"
+  },
+  {
+    "user_id": "da81b7a9-9869-4d94-9ba2-a924282118f6",
+    "institution": "RIKEN",
+    "field": "Protein Folding AI",
+    "trl_level": 5,
+    "publication_count": 31,
+    "patent_count": 2,
+    "looking_for": "spin_off"
+  },
+  {
+    "user_id": "63fa67d8-d0dc-45d6-9ce1-c769263df99d",
+    "institution": "CSIC Madrid",
+    "field": "Nanomedicine",
+    "trl_level": 4,
+    "publication_count": 22,
+    "patent_count": 3,
+    "looking_for": "funding"
+  },
+  {
+    "user_id": "2d0d207c-6dad-466d-a33a-6edca48ce369",
+    "institution": "Lagos Tech University",
+    "field": "AgriSensor Networks",
+    "trl_level": 3,
+    "publication_count": 8,
+    "patent_count": 0,
+    "looking_for": "funding"
+  },
+  {
+    "user_id": "1d9ccf8f-4066-4a3b-af42-684587623220",
+    "institution": "Tsinghua University",
+    "field": "Carbon Capture Materials",
+    "trl_level": 7,
+    "publication_count": 55,
+    "patent_count": 8,
+    "looking_for": "industry_partner"
+  },
+  {
+    "user_id": "3e684261-eadc-40ef-b4d3-325c90baeec1",
+    "institution": "IIT Bombay",
+    "field": "Medical Imaging AI",
+    "trl_level": 5,
+    "publication_count": 19,
+    "patent_count": 1,
+    "looking_for": "spin_off"
+  },
+  {
+    "user_id": "ec6b3c1f-c55f-4ceb-890c-e47143619f92",
+    "institution": "KTH Royal Institute",
+    "field": "Smart Grid Control",
+    "trl_level": 6,
+    "publication_count": 38,
+    "patent_count": 4,
+    "looking_for": "industry_partner"
+  },
+  {
+    "user_id": "03ec1866-d87e-448e-a39a-ba0f8a29ec32",
+    "institution": "Khalifa University",
+    "field": "Desalination Tech",
+    "trl_level": 4,
+    "publication_count": 14,
+    "patent_count": 2,
+    "looking_for": "funding"
+  },
+  {
+    "user_id": "cb106441-2376-4d96-9128-42be74b96f24",
+    "institution": "UNAM",
+    "field": "Earthquake Prediction ML",
+    "trl_level": 3,
+    "publication_count": 9,
+    "patent_count": 0,
+    "looking_for": "funding"
+  },
+  {
+    "user_id": "da3ba688-5468-4ba3-960e-ecb1ff6abc7d",
+    "institution": "Warsaw Polytechnic",
+    "field": "Cybersecurity Protocols",
+    "trl_level": 5,
+    "publication_count": 26,
+    "patent_count": 3,
+    "looking_for": "industry_partner"
+  },
+  {
+    "user_id": "ce18ee73-7db7-42f3-a8d6-0173f60b8e4d",
+    "institution": "KNUST",
+    "field": "Solar Cell Efficiency",
+    "trl_level": 4,
+    "publication_count": 17,
+    "patent_count": 1,
+    "looking_for": "spin_off"
+  },
+  {
+    "user_id": "2389e3c0-0963-4226-92aa-10146e2a0bc3",
+    "institution": "DTU",
+    "field": "Offshore Wind Optimization",
+    "trl_level": 7,
+    "publication_count": 42,
+    "patent_count": 6,
+    "looking_for": "industry_partner"
+  },
+  {
+    "user_id": "9b3bb261-4449-4201-a36e-c2f232d3310b",
+    "institution": "IISc Bangalore",
+    "field": "Neuromorphic Computing",
+    "trl_level": 5,
+    "publication_count": 29,
+    "patent_count": 2,
+    "looking_for": "spin_off"
+  },
+  {
+    "user_id": "3b1a915e-4a7a-4dd2-af05-a59b76fe23ab",
+    "institution": "INRIA Paris",
+    "field": "Federated Learning Privacy",
+    "trl_level": 6,
+    "publication_count": 33,
+    "patent_count": 4,
+    "looking_for": "industry_partner"
+  },
+  {
+    "user_id": "876e07e6-3c7d-4529-b551-2dd28f1196d6",
+    "institution": "MIT",
+    "field": "CRISPR Gene Editing",
+    "trl_level": 8,
+    "publication_count": 61,
+    "patent_count": 9,
+    "looking_for": "spin_off"
+  },
+  {
+    "user_id": "00860afb-8dfa-4080-a763-92b286ddca86",
+    "institution": "UCT",
+    "field": "Malaria Diagnostics AI",
+    "trl_level": 3,
+    "publication_count": 11,
+    "patent_count": 0,
+    "looking_for": "funding"
+  },
+  {
+    "user_id": "2e204c9d-230b-4c5b-92f3-a6fb695560ee",
+    "institution": "CTU Prague",
+    "field": "Autonomous Drone Swarms",
+    "trl_level": 5,
+    "publication_count": 21,
+    "patent_count": 2,
+    "looking_for": "spin_off"
+  },
+  {
+    "user_id": "9b202340-978a-4426-933b-1c356fd9ddac",
+    "institution": "Osaka University",
+    "field": "Gut Microbiome Genomics",
+    "trl_level": 6,
+    "publication_count": 44,
+    "patent_count": 5,
+    "looking_for": "industry_partner"
+  },
+  {
+    "user_id": "1ec450be-3899-4537-a07d-827d12a61131",
+    "institution": "Sultan Qaboos University",
+    "field": "Photovoltaic Nanocoatings",
+    "trl_level": 4,
+    "publication_count": 16,
+    "patent_count": 1,
+    "looking_for": "funding"
+  }
+]

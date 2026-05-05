@@ -1,0 +1,82 @@
+[
+  {
+    "user_id": "d86b9045-12d2-446b-9422-88e204538029",
+    "investor_type": "vc",
+    "ticket_min": 50000,
+    "ticket_max": 500000,
+    "stage_focus": "seed",
+    "risk_appetite": "high"
+  },
+  {
+    "user_id": "f517b3fb-4165-42e6-9c2a-ba5f34974b06",
+    "investor_type": "vc",
+    "ticket_min": 100000,
+    "ticket_max": 2000000,
+    "stage_focus": "series_a",
+    "risk_appetite": "medium"
+  },
+  {
+    "user_id": "57d19008-acb3-42f6-afb6-7a87644cfb09",
+    "investor_type": "corporate_vc",
+    "ticket_min": 200000,
+    "ticket_max": 5000000,
+    "stage_focus": "growth",
+    "risk_appetite": "low"
+  },
+  {
+    "user_id": "26faf463-5dd4-47ba-ae05-74a5175f7010",
+    "investor_type": "angel",
+    "ticket_min": 10000,
+    "ticket_max": 100000,
+    "stage_focus": "pre_seed",
+    "risk_appetite": "high"
+  },
+  {
+    "user_id": "707cf86e-0dd5-423f-bd01-3f16175fb1cc",
+    "investor_type": "grant",
+    "ticket_min": 20000,
+    "ticket_max": 300000,
+    "stage_focus": "seed",
+    "risk_appetite": "low"
+  },
+  {
+    "user_id": "ca4491f5-b391-4f46-a399-1b635763d010",
+    "investor_type": "vc",
+    "ticket_min": 5000,
+    "ticket_max": 80000,
+    "stage_focus": "pre_seed",
+    "risk_appetite": "high"
+  },
+  {
+    "user_id": "fdffd5c8-46f9-4844-a26f-b22d32940fc4",
+    "investor_type": "vc",
+    "ticket_min": 250000,
+    "ticket_max": 3000000,
+    "stage_focus": "series_a",
+    "risk_appetite": "medium"
+  },
+  {
+    "user_id": "96ac54a2-b34c-499b-b654-ed0d01d3fb0b",
+    "investor_type": "corporate_vc",
+    "ticket_min": 500000,
+    "ticket_max": 10000000,
+    "stage_focus": "growth",
+    "risk_appetite": "low"
+  },
+  {
+    "user_id": "84d6378a-8401-418a-97e6-e305f46edfc2",
+    "investor_type": "angel",
+    "ticket_min": 5000,
+    "ticket_max": 50000,
+    "stage_focus": "pre_seed",
+    "risk_appetite": "high"
+  },
+  {
+    "user_id": "b71375c8-6921-40d5-9d83-3b995b564009",
+    "investor_type": "grant",
+    "ticket_min": 30000,
+    "ticket_max": 400000,
+    "stage_focus": "seed",
+    "risk_appetite": "medium"
+  }
+]

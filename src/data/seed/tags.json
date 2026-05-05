@@ -1,0 +1,182 @@
+[
+  {
+    "id": "f7a07f21-5918-49ef-870b-5ed1126b0ac9",
+    "name": "Artificial Intelligence",
+    "category": "technology"
+  },
+  {
+    "id": "4ef90599-4f76-4b64-8721-af19d28abc62",
+    "name": "Machine Learning",
+    "category": "technology"
+  },
+  {
+    "id": "b2016b85-1b5c-4c25-9a57-93e784c56a4e",
+    "name": "Blockchain",
+    "category": "technology"
+  },
+  {
+    "id": "7c37ab4f-79a0-4db1-a311-bb011298a367",
+    "name": "Quantum Computing",
+    "category": "technology"
+  },
+  {
+    "id": "be4bcdc1-cc16-4bc7-a187-9b5373fda5b0",
+    "name": "CRISPR",
+    "category": "technology"
+  },
+  {
+    "id": "31259c11-e2ea-48fe-8b79-4ff80035ef39",
+    "name": "Nanotechnology",
+    "category": "technology"
+  },
+  {
+    "id": "0c975dc0-7fe9-4bf8-a99f-05b0dec9c06c",
+    "name": "Computer Vision",
+    "category": "technology"
+  },
+  {
+    "id": "15e8f9a2-45eb-4cda-be70-f16831efcb67",
+    "name": "Natural Language Processing",
+    "category": "technology"
+  },
+  {
+    "id": "26f6073a-5da8-4fbc-b193-6cf656727b8a",
+    "name": "IoT",
+    "category": "technology"
+  },
+  {
+    "id": "f196c73d-d786-44ba-a996-9617a37269ca",
+    "name": "Edge Computing",
+    "category": "technology"
+  },
+  {
+    "id": "6b1a3da6-ccaf-4650-839b-0f3b47993988",
+    "name": "Robotics",
+    "category": "technology"
+  },
+  {
+    "id": "7a025f44-7823-427f-88ec-1463aefb1a0b",
+    "name": "Photonics",
+    "category": "technology"
+  },
+  {
+    "id": "e6f85788-eae6-4ab9-a8bb-2e505207666a",
+    "name": "HealthTech",
+    "category": "industry"
+  },
+  {
+    "id": "9e57a559-0eb6-40a0-9807-b666c789d111",
+    "name": "AgriTech",
+    "category": "industry"
+  },
+  {
+    "id": "174292d1-2e85-4854-a9e5-8c6584b24dc4",
+    "name": "FinTech",
+    "category": "industry"
+  },
+  {
+    "id": "79a88d51-6251-4606-a23a-2863f2b35ece",
+    "name": "CleanTech",
+    "category": "industry"
+  },
+  {
+    "id": "7469ca0e-ef35-4d6d-9350-f3848347867f",
+    "name": "SpaceTech",
+    "category": "industry"
+  },
+  {
+    "id": "df08b227-1b1f-4635-9a0c-632518d7922d",
+    "name": "DeepTech",
+    "category": "industry"
+  },
+  {
+    "id": "17367ddb-7d89-46fc-8aae-47940d4d9524",
+    "name": "BioTech",
+    "category": "industry"
+  },
+  {
+    "id": "2df2f438-cc6a-4cb7-8938-86827f7086f2",
+    "name": "MedTech",
+    "category": "industry"
+  },
+  {
+    "id": "c4a8ca9d-5700-4604-ae9e-9422782fd957",
+    "name": "EdTech",
+    "category": "industry"
+  },
+  {
+    "id": "62268e27-513f-4c15-905f-45728478fe20",
+    "name": "Cybersecurity",
+    "category": "industry"
+  },
+  {
+    "id": "50df0f3a-1f5f-4f91-a1d1-bd8fb8b7bcad",
+    "name": "Logistics",
+    "category": "industry"
+  },
+  {
+    "id": "c93a8fce-705f-44ab-ba72-13015dc04dc4",
+    "name": "Energy",
+    "category": "industry"
+  },
+  {
+    "id": "e3c5d5fe-dbf1-409b-8f74-1d749e04d47b",
+    "name": "Drug Discovery",
+    "category": "application"
+  },
+  {
+    "id": "ef592f5e-cb8b-4925-a12a-5b9f337570f9",
+    "name": "Precision Agriculture",
+    "category": "application"
+  },
+  {
+    "id": "f4751276-db8b-4f5b-b5ca-39bf7a9f6398",
+    "name": "Fraud Detection",
+    "category": "application"
+  },
+  {
+    "id": "47afe871-0380-424e-b2a5-a51efd082d4d",
+    "name": "Carbon Capture",
+    "category": "application"
+  },
+  {
+    "id": "3f809b34-453f-439d-9a6c-cf669462bf71",
+    "name": "Satellite Imagery",
+    "category": "application"
+  },
+  {
+    "id": "79e0db43-5719-4eef-ae55-d369ff346989",
+    "name": "Diagnostics",
+    "category": "application"
+  },
+  {
+    "id": "0ea2a063-bed9-42df-a079-57c1e7575e40",
+    "name": "Smart Grids",
+    "category": "application"
+  },
+  {
+    "id": "13b987da-c5a9-4cc9-bbd8-257ffa6760a8",
+    "name": "Supply Chain",
+    "category": "application"
+  },
+  {
+    "id": "c27ef8dc-c46c-48c1-9077-900c2ec1929b",
+    "name": "Autonomous Vehicles",
+    "category": "application"
+  },
+  {
+    "id": "70b4af49-14ac-4bd8-9b5e-c3196ecc6329",
+    "name": "Mental Health",
+    "category": "application"
+  },
+  {
+    "id": "b587ef3a-11d6-421b-b7d6-b4051c2c7326",
+    "name": "Genomics",
+    "category": "application"
+  },
+  {
+    "id": "6523c4e7-e0f2-4cfa-b1ad-933967834a6c",
+    "name": "Climate Modeling",
+    "category": "application"
+  }
+]

@@ -1,0 +1,317 @@
+[
+  {
+    "user_id": "628dead4-574a-47af-b0a8-9241cb61b22d",
+    "name": "Dr. Amara Osei",
+    "short_description": "Computational Biology researcher at University of Accra.",
+    "country": "Ghana",
+    "website": "https://acci.edu.gh/osei"
+  },
+  {
+    "user_id": "ad0848d8-f5cf-4a5e-bfdf-b7ecdab4a6d6",
+    "name": "Prof. Lena Brandt",
+    "short_description": "Quantum Sensing researcher at TU Munich.",
+    "country": "Germany",
+    "website": "https://tum.de/brandt"
+  },
+  {
+    "user_id": "da81b7a9-9869-4d94-9ba2-a924282118f6",
+    "name": "Dr. Yuki Tanaka",
+    "short_description": "Protein Folding AI researcher at RIKEN.",
+    "country": "Japan",
+    "website": "https://riken.jp/tanaka"
+  },
+  {
+    "user_id": "63fa67d8-d0dc-45d6-9ce1-c769263df99d",
+    "name": "Dr. Sofia Hernandez",
+    "short_description": "Nanomedicine researcher at CSIC Madrid.",
+    "country": "Spain",
+    "website": "https://csic.es/hernandez"
+  },
+  {
+    "user_id": "2d0d207c-6dad-466d-a33a-6edca48ce369",
+    "name": "Prof. James Okafor",
+    "short_description": "AgriSensor Networks researcher at Lagos Tech University.",
+    "country": "Nigeria",
+    "website": "https://ltu.ng/okafor"
+  },
+  {
+    "user_id": "1d9ccf8f-4066-4a3b-af42-684587623220",
+    "name": "Dr. Mei Lin",
+    "short_description": "Carbon Capture Materials researcher at Tsinghua University.",
+    "country": "China",
+    "website": "https://tsinghua.edu.cn/meilin"
+  },
+  {
+    "user_id": "3e684261-eadc-40ef-b4d3-325c90baeec1",
+    "name": "Dr. Priya Nair",
+    "short_description": "Medical Imaging AI researcher at IIT Bombay.",
+    "country": "India",
+    "website": "https://iitb.ac.in/nair"
+  },
+  {
+    "user_id": "ec6b3c1f-c55f-4ceb-890c-e47143619f92",
+    "name": "Prof. Erik Lindqvist",
+    "short_description": "Smart Grid Control researcher at KTH Royal Institute.",
+    "country": "Sweden",
+    "website": "https://kth.se/lindqvist"
+  },
+  {
+    "user_id": "03ec1866-d87e-448e-a39a-ba0f8a29ec32",
+    "name": "Dr. Fatima Al-Rashid",
+    "short_description": "Desalination Tech researcher at Khalifa University.",
+    "country": "UAE",
+    "website": "https://ku.ac.ae/alrashid"
+  },
+  {
+    "user_id": "cb106441-2376-4d96-9128-42be74b96f24",
+    "name": "Dr. Carlos Mendez",
+    "short_description": "Earthquake Prediction ML researcher at UNAM.",
+    "country": "Mexico",
+    "website": "https://unam.mx/mendez"
+  },
+  {
+    "user_id": "da3ba688-5468-4ba3-960e-ecb1ff6abc7d",
+    "name": "Prof. Anna Kowalski",
+    "short_description": "Cybersecurity Protocols researcher at Warsaw Polytechnic.",
+    "country": "Poland",
+    "website": "https://pw.edu.pl/kowalski"
+  },
+  {
+    "user_id": "ce18ee73-7db7-42f3-a8d6-0173f60b8e4d",
+    "name": "Dr. Kwame Asante",
+    "short_description": "Solar Cell Efficiency researcher at KNUST.",
+    "country": "Ghana",
+    "website": "https://knust.edu.gh/asante"
+  },
+  {
+    "user_id": "2389e3c0-0963-4226-92aa-10146e2a0bc3",
+    "name": "Prof. Ingrid Sorensen",
+    "short_description": "Offshore Wind Optimization researcher at DTU.",
+    "country": "Denmark",
+    "website": "https://dtu.dk/sorensen"
+  },
+  {
+    "user_id": "9b3bb261-4449-4201-a36e-c2f232d3310b",
+    "name": "Dr. Ravi Shankar",
+    "short_description": "Neuromorphic Computing researcher at IISc Bangalore.",
+    "country": "India",
+    "website": "https://iisc.ac.in/shankar"
+  },
+  {
+    "user_id": "3b1a915e-4a7a-4dd2-af05-a59b76fe23ab",
+    "name": "Dr. Claire Dubois",
+    "short_description": "Federated Learning Privacy researcher at INRIA Paris.",
+    "country": "France",
+    "website": "https://inria.fr/dubois"
+  },
+  {
+    "user_id": "876e07e6-3c7d-4529-b551-2dd28f1196d6",
+    "name": "Prof. Marcus Chen",
+    "short_description": "CRISPR Gene Editing researcher at MIT.",
+    "country": "USA",
+    "website": "https://mit.edu/mchen"
+  },
+  {
+    "user_id": "00860afb-8dfa-4080-a763-92b286ddca86",
+    "name": "Dr. Naledi Dlamini",
+    "short_description": "Malaria Diagnostics AI researcher at UCT.",
+    "country": "S. Africa",
+    "website": "https://uct.ac.za/dlamini"
+  },
+  {
+    "user_id": "2e204c9d-230b-4c5b-92f3-a6fb695560ee",
+    "name": "Dr. Tom\u00e1s Novak",
+    "short_description": "Autonomous Drone Swarms researcher at CTU Prague.",
+    "country": "Czech",
+    "website": "https://cvut.cz/novak"
+  },
+  {
+    "user_id": "9b202340-978a-4426-933b-1c356fd9ddac",
+    "name": "Prof. Hana Yamamoto",
+    "short_description": "Gut Microbiome Genomics researcher at Osaka University.",
+    "country": "Japan",
+    "website": "https://osaka-u.ac.jp/yamamoto"
+  },
+  {
+    "user_id": "1ec450be-3899-4537-a07d-827d12a61131",
+    "name": "Dr. Ibrahim Al-Farsi",
+    "short_description": "Photovoltaic Nanocoatings researcher at Sultan Qaboos University.",
+    "country": "Oman",
+    "website": "https://squ.edu.om/alfarsi"
+  },
+  {
+    "user_id": "a689e628-e61d-47bc-9a55-55db54876c2e",
+    "name": "NovaMed Solutions",
+    "short_description": "MedTech company at startup stage.",
+    "country": "Germany",
+    "website": "https://novamed.de"
+  },
+  {
+    "user_id": "eea9603f-6538-41c4-be81-c86ef3578ce0",
+    "name": "GreenField AI",
+    "short_description": "AgriTech company at scaleup stage.",
+    "country": "UK",
+    "website": "https://greenfield.ai"
+  },
+  {
+    "user_id": "0ab767a9-7b42-48c8-b949-7a8a9c7b4f72",
+    "name": "CipherCore",
+    "short_description": "Cybersecurity company at startup stage.",
+    "country": "Israel",
+    "website": "https://ciphercore.io"
+  },
+  {
+    "user_id": "20d13d00-37f9-4205-a888-76b9a8bedb4c",
+    "name": "HelioGrid",
+    "short_description": "Energy company at scaleup stage.",
+    "country": "Denmark",
+    "website": "https://heliogrid.dk"
+  },
+  {
+    "user_id": "5b71d41d-47cb-49f9-b0c6-ce6d12f06d8c",
+    "name": "BioSynth Labs",
+    "short_description": "BioTech company at startup stage.",
+    "country": "USA",
+    "website": "https://biosynth.com"
+  },
+  {
+    "user_id": "f4f992d5-93b7-483e-a448-1ad3bc3038b3",
+    "name": "TraceFlow",
+    "short_description": "Logistics company at scaleup stage.",
+    "country": "France",
+    "website": "https://traceflow.fr"
+  },
+  {
+    "user_id": "30d88699-0d3a-45d1-b998-01e5207424c4",
+    "name": "QuantumBridge",
+    "short_description": "FinTech company at corporate stage.",
+    "country": "Canada",
+    "website": "https://qbridge.ca"
+  },
+  {
+    "user_id": "a071262d-8fec-4277-9cb1-123421700ba8",
+    "name": "AgroSense",
+    "short_description": "AgriTech company at startup stage.",
+    "country": "Brazil",
+    "website": "https://agrosense.com.br"
+  },
+  {
+    "user_id": "b6573290-574d-4065-87c9-17ff1a8e97b8",
+    "name": "ClearMind Health",
+    "short_description": "HealthTech company at scaleup stage.",
+    "country": "USA",
+    "website": "https://clearmind.health"
+  },
+  {
+    "user_id": "dc5d2d24-803a-4320-afee-57830c6e6905",
+    "name": "OrbitalX",
+    "short_description": "SpaceTech company at startup stage.",
+    "country": "UAE",
+    "website": "https://orbitalx.ae"
+  },
+  {
+    "user_id": "b07bdcf3-669f-44a3-aa35-be49e37c7709",
+    "name": "NanoShield",
+    "short_description": "MedTech company at startup stage.",
+    "country": "South Korea",
+    "website": "https://nanoshield.kr"
+  },
+  {
+    "user_id": "a69f9b30-a889-4425-8696-ad652e1dc283",
+    "name": "EduPilot",
+    "short_description": "EdTech company at scaleup stage.",
+    "country": "India",
+    "website": "https://edupilot.in"
+  },
+  {
+    "user_id": "05c16008-3070-4a0a-a78a-e676226b87f8",
+    "name": "Volterra Energy",
+    "short_description": "CleanTech company at corporate stage.",
+    "country": "Italy",
+    "website": "https://volterra.it"
+  },
+  {
+    "user_id": "b2f17250-c873-475b-bf3b-b022e3557ce7",
+    "name": "DroneLogic",
+    "short_description": "Logistics company at startup stage.",
+    "country": "Poland",
+    "website": "https://dronelogic.pl"
+  },
+  {
+    "user_id": "1c2b25d8-8658-4ab9-bd71-dff75512f0c4",
+    "name": "PharmAI",
+    "short_description": "HealthTech company at corporate stage.",
+    "country": "Switzerland",
+    "website": "https://pharmai.ch"
+  },
+  {
+    "user_id": "d86b9045-12d2-446b-9422-88e204538029",
+    "name": "Sequoia BioVentures",
+    "short_description": "VC investing in seed stage companies.",
+    "country": "USA",
+    "website": "https://sequoiabv.com"
+  },
+  {
+    "user_id": "f517b3fb-4165-42e6-9c2a-ba5f34974b06",
+    "name": "EuroTech Capital",
+    "short_description": "VC investing in series_a stage companies.",
+    "country": "Germany",
+    "website": "https://eurotechcap.de"
+  },
+  {
+    "user_id": "57d19008-acb3-42f6-afb6-7a87644cfb09",
+    "name": "Siemens Innovation VC",
+    "short_description": "CORPORATE_VC investing in growth stage companies.",
+    "country": "Germany",
+    "website": "https://siemens-vc.de"
+  },
+  {
+    "user_id": "26faf463-5dd4-47ba-ae05-74a5175f7010",
+    "name": "Angel Hub Asia",
+    "short_description": "ANGEL investing in pre_seed stage companies.",
+    "country": "Singapore",
+    "website": "https://angelhub.sg"
+  },
+  {
+    "user_id": "707cf86e-0dd5-423f-bd01-3f16175fb1cc",
+    "name": "GreenFund Europe",
+    "short_description": "GRANT investing in seed stage companies.",
+    "country": "Netherlands",
+    "website": "https://greenfund.eu"
+  },
+  {
+    "user_id": "ca4491f5-b391-4f46-a399-1b635763d010",
+    "name": "Horizons Africa",
+    "short_description": "VC investing in pre_seed stage companies.",
+    "country": "Kenya",
+    "website": "https://horizons.africa"
+  },
+  {
+    "user_id": "fdffd5c8-46f9-4844-a26f-b22d32940fc4",
+    "name": "DeepTech Partners",
+    "short_description": "VC investing in series_a stage companies.",
+    "country": "UK",
+    "website": "https://deeptechpartners.co.uk"
+  },
+  {
+    "user_id": "96ac54a2-b34c-499b-b654-ed0d01d3fb0b",
+    "name": "MedInvest Group",
+    "short_description": "CORPORATE_VC investing in growth stage companies.",
+    "country": "Switzerland",
+    "website": "https://medinvest.ch"
+  },
+  {
+    "user_id": "84d6378a-8401-418a-97e6-e305f46edfc2",
+    "name": "AgriAngels",
+    "short_description": "ANGEL investing in pre_seed stage companies.",
+    "country": "India",
+    "website": "https://agriangels.in"
+  },
+  {
+    "user_id": "b71375c8-6921-40d5-9d83-3b995b564009",
+    "name": "ClimateFirst Fund",
+    "short_description": "GRANT investing in seed stage companies.",
+    "country": "Denmark",
+    "website": "https://climatefirst.dk"
+  }
+]
